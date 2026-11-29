@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0" />
+    <title>Sovereign Pixel: Might &amp; Command</title>
+    <meta name="description" content="A 2.5D Isometric RPG/RTS hybrid on a hex grid. Build your base castle, send workers to mine resources, and battle rival forces." />
+    <meta property="og:title" content="Sovereign Pixel: Might &amp; Command" />
+    <meta property="og:description" content="A 2.5D Isometric RPG/RTS hybrid on a hex grid. Build your base castle, send workers to mine resources, and battle rival forces." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              display: ['Cinzel', 'serif'],
+              sans: ['Plus Jakarta Sans', 'system-ui', 'sans-serif'],
+              mono: ['JetBrains Mono', 'monospace'],
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      body {
+        overscroll-behavior: none;
+        touch-action: none;
+        background-color: #081221;
+        color: #f1f5f9;
+        overflow: hidden;
+      }
+      canvas {
+        image-rendering: pixelated;
+      }
+      .no-scrollbar::-webkit-scrollbar {
+        display: none;
+      }
+      .no-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
